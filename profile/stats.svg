@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kumar Abhishek&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 10, Total Commits  : 7060, Total PRs: 1979, Total Issues: 112, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Stars Earned: 10, Total Commits  : 7066, Total PRs: 1982, Total Issues: 112, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 86.02557506107001;
+        stroke-dashoffset: 86.02427222199545;
       }
     }
   
